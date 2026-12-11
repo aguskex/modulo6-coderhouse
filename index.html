@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>modulo3-coderhouse</title>
+    <title>Naturaleza y Medio Ambiente | Natural-ES</title>
+    <meta name="description" content="Natural-ES: espacio dedicado a la naturaleza, la conservación ambiental y el cuidado de los ecosistemas.">
     <link rel="stylesheet" href="./styles/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,11 +14,10 @@
 </head>
 <body>
     <header>
-        <nav class="navbar lg:navbar-expand bg-1 navbar-custom">
+        <nav class="navbar lg:navbar-expand bg-1 navbar-custom" aria-label="Navegación principal">
             <div class="container-fluid">
                 <a class="navbar-brand" href="#">Natural-ES</a>
 
-                <!-- Botón hamburguesa -->
                 <button class="btn-icon navbar-toggler"
                     type="button"
                     data-bs-toggle="drawer"
@@ -28,15 +28,14 @@
                     <span class="navbar-toggler-icon" aria-hidden="true"></span>
                 </button>
 
-                <!-- Menú responsive de Bootstrap 6 -->
                 <dialog class="drawer drawer-end"
                     id="menuNatural"
                     tabindex="-1"
                     aria-labelledby="menuTitulo">
                     <div class="drawer-header">
-                        <h5 class="drawer-title" id="menuTitulo">
+                        <h2 class="drawer-title h5" id="menuTitulo">
                             Natural-ES
-                        </h5>
+                        </h2>
 
                         <button type="button"
                             class="btn-close"
@@ -81,11 +80,11 @@
     </header>
 
     <main>
-        <section class="grid-section">
+        <section class="grid-section" aria-labelledby="titulo-inicio">
             <div class="info-izquierda">
-                <h1 class="title">Bienvenidos a mi sitio web</h1>
+                <h1 id="titulo-inicio" class="title">Naturaleza y medio ambiente en Natural-ES</h1>
                 <article data-aos="fade-up" data-aos-duration="600">
-                    <p>Pagina dedicada a la naturaleza y el medio ambiente.</p>
+                    <p>Página dedicada a la naturaleza, la conservación ambiental y el cuidado del medio ambiente.</p>
                 </article>
 
                 <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseExample" aria-expanded="false" aria-controls="collapseExample" data-aos="fade-up" data-aos-delay="100" data-aos-duration="600">
@@ -96,31 +95,31 @@
                 <div class="carousel-inner">
                     <div class="carousel-item active">
                         <figure>
-                            <img src="src/carrousel1.jpg" class="d-block w-100 rounded-5" alt="Bosque verde con cielo despejado">
+                            <img src="src/carrousel1.jpg" class="d-block w-100 rounded-5" alt="Bosque verde frondoso bajo un cielo despejado">
+                            <figcaption>Bosque verde con cielo despejado</figcaption>
                         </figure>
-                        <figcaption>Descripción de la imagen 1</figcaption>
                     </div>
                     <div class="carousel-item">
                         <figure>
-                            <img src="src/carrousel2.jpg" class="d-block w-100 rounded-5" alt="Bosque estilo otoño con pasto seco">
+                            <img src="src/carrousel2.jpg" class="d-block w-100 rounded-5" alt="Sendero en bosque otoñal rodeado de pasto seco">
+                            <figcaption>Bosque estilo otoño con pasto seco</figcaption>
                         </figure>
-                        <figcaption>Descripción de la imagen 2</figcaption>
                     </div>
                     <div class="carousel-item">
                         <figure>
-                            <img src="src/carrousel3.jpg" class="d-block w-100 rounded-5" alt="camino de tierra con árboles y pasto verde">
+                            <img src="src/carrousel3.jpg" class="d-block w-100 rounded-5" alt="Camino de tierra rodeado de árboles y pasto verde">
+                            <figcaption>Camino de tierra con árboles y pasto verde</figcaption>
                         </figure>
-                        <figcaption>Descripción de la imagen 3</figcaption>
                     </div>
                 </div>
                 <div>
                     <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
                         <span class="carousel-icon-prev" aria-hidden="true"></span>
-                        <span class="visually-hidden">Previous</span>
+                        <span class="visually-hidden">Anterior</span>
                     </button>
                     <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="next">
                         <span class="carousel-icon-next" aria-hidden="true"></span>
-                        <span class="visually-hidden">Next</span>
+                        <span class="visually-hidden">Siguiente</span>
                     </button>
                 </div>
             </div>
@@ -128,7 +127,7 @@
     </main>
 
     <footer>
-        <p>&copy; 2026 - Mi sitio web.</p>
+        <p>&copy; 2026 - Natural-ES. Todos los derechos reservados.</p>
     </footer>
 
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
