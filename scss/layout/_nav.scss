@@ -1,0 +1,73 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+.navbar-custom {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 1rem 5rem;
+  background-color: $color-primario;
+
+  .navbar-brand {
+    color: $color-claro;
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: $color-acento;
+    }
+  }
+
+  .nav-link {
+    color: $color-claro;
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: $color-acento;
+    }
+
+    &:focus {
+      color: $color-acento;
+      @include foco-accesible($color-acento);
+    }
+
+    &:active {
+      color: $color-blanco;
+    }
+
+    &.active {
+      color: $color-acento;
+      font-weight: bold;
+    }
+  }
+
+  .drawer {
+    background-color: $color-primario;
+    color: $color-claro;
+  }
+
+  .drawer-title {
+    color: $color-claro;
+  }
+
+  .drawer-body .nav-link {
+    padding: 0.8rem;
+  }
+
+  .navbar-toggler {
+    border-color: $color-acento;
+  }
+}
+
+@media (max-width: 767px) {
+  .navbar-custom {
+    padding: $padding-nav-mobile;
+  }
+}
+
+@media (min-width: 1024px) {
+  .navbar-custom {
+    padding: $padding-nav-desktop;
+  }
+}

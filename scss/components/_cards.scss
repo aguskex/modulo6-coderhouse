@@ -1,0 +1,8 @@
+@use "../utilities/variables" as *;
+
+.imagen {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border-radius: $radio-borde-sm;
+}
