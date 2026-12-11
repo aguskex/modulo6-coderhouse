@@ -1,0 +1,27 @@
+@use "../utilities/variables" as *;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: $color-acento;
+  color: $color-primario;
+  padding-top: 65px;
+}
+
+article {
+  padding: 20px;
+  background-color: $color-superficie-suave;
+  border-radius: $radio-borde-sm;
+  width: 100%;
+  max-width: 600px;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  margin-top: 2rem;
+}

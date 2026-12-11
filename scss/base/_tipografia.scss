@@ -1,0 +1,16 @@
+@use "../utilities/variables" as *;
+
+body {
+  font-family: $fuente-principal;
+  font-weight: $peso-fuente-body;
+}
+
+.title {
+  color: $color-primario;
+  font-weight: $peso-fuente-titulo;
+  font-size: 2rem;
+}
+
+p {
+  font-size: 1.1rem;
+}

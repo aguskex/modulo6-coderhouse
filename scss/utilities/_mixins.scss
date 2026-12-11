@@ -1,0 +1,10 @@
+@mixin foco-accesible($color-borde) {
+  outline: 2px solid $color-borde;
+  outline-offset: 3px;
+}
+
+@mixin columna-gap($gap) {
+  display: flex;
+  flex-direction: column;
+  gap: $gap;
+}
