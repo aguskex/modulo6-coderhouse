@@ -8,3 +8,18 @@
   flex-direction: column;
   gap: $gap;
 }
+
+@mixin elevacion-suave($offset: 2px) {
+  transform: translateY($offset * -1);
+}
+
+@keyframes entrada-sutil {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
