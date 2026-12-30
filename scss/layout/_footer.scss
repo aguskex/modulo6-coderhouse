@@ -2,4 +2,27 @@
 
 footer {
   color: $color-primario;
+  border-top: 1px solid rgba(45, 36, 21, 0.2);
+
+  .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.25rem;
+    margin-bottom: 1rem;
+    list-style: none;
+    padding: 0;
+
+    a {
+      color: $color-primario;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.2s ease;
+
+      &:hover {
+        color: $color-secundario;
+        text-decoration: underline;
+      }
+    }
+  }
 }

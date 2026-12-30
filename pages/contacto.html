@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contacto Ambiental | Natural-ES</title>
     <meta name="description" content="Ponete en contacto con Natural-ES para consultas, asesoramiento y proyectos de conservación ambiental.">
+    <meta name="keywords" content="contacto Natural-ES, consultas ambientales, asesoramiento ecológico, teléfono medio ambiente">
     <link rel="stylesheet" href="../styles/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -90,9 +91,44 @@
                 <figcaption class="mt-2">Atención y contacto en entorno natural</figcaption>
             </figure>
         </section>
+
+        <section class="content-section" aria-labelledby="form-contacto-titulo">
+            <h2 id="form-contacto-titulo" class="section-title">Envianos tu consulta</h2>
+            <form class="contact-form" action="#" method="post" data-aos="fade-up" data-aos-duration="600">
+                <div>
+                    <label for="nombre" class="form-label">Nombre completo</label>
+                    <input type="text" id="nombre" name="nombre" class="form-control" placeholder="Tu nombre" required>
+                </div>
+                <div>
+                    <label for="correo" class="form-label">Correo electrónico</label>
+                    <input type="email" id="correo" name="correo" class="form-control" placeholder="ejemplo@correo.com" required>
+                </div>
+                <div>
+                    <label for="motivo" class="form-label">Tipo de consulta</label>
+                    <select id="motivo" name="motivo" class="form-control">
+                        <option value="proyectos">Proyectos ambientales</option>
+                        <option value="servicios">Servicios y talleres</option>
+                        <option value="general">Consulta general</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="mensaje" class="form-label">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" class="form-control" placeholder="Contanos en qué podemos ayudarte" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+            </form>
+        </section>
+
     </main>
 
     <footer>
+        <ul class="footer-links" aria-label="Enlaces del pie de página">
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="./proyectos.html">Proyectos</a></li>
+            <li><a href="./servicios.html">Servicios</a></li>
+            <li><a href="./sobre-mi.html">Sobre Nosotros</a></li>
+            <li><a href="#">Contacto</a></li>
+        </ul>
         <p>&copy; 2026 - Natural-ES. Todos los derechos reservados.</p>
     </footer>
 

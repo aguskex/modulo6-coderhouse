@@ -10,7 +10,7 @@
 }
 body {
   font-family: "Roboto Mono", sans-serif;
-  font-weight: 200;
+  font-weight: 400;
 }
 
 .title {
@@ -182,6 +182,26 @@ footer {
 }
 footer {
   color: #2d2415;
+  border-top: 1px solid rgba(45, 36, 21, 0.2);
+}
+footer .footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.25rem;
+  margin-bottom: 1rem;
+  list-style: none;
+  padding: 0;
+}
+footer .footer-links a {
+  color: #2d2415;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+footer .footer-links a:hover {
+  color: #6f5834;
+  text-decoration: underline;
 }
 
 button,
@@ -208,6 +228,91 @@ button:active,
   max-width: 400px;
   height: auto;
   border-radius: 5px;
+}
+
+.content-section {
+  max-width: 1140px;
+  margin: 2.5rem auto;
+  padding: 0 1.25rem;
+}
+.content-section .section-title {
+  color: #2d2415;
+  font-weight: 700;
+  font-size: 1.6rem;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+@media (min-width: 768px) {
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 1024px) {
+  .cards-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.info-card {
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(45, 36, 21, 0.15);
+  border-radius: 5px;
+  padding: 1.5rem;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+.info-card:hover {
+  transform: translateY(-4px);
+  border-color: #2d2415;
+}
+.info-card h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #2d2415;
+  margin: 0;
+}
+.info-card p {
+  font-size: 0.95rem;
+  margin: 0;
+}
+.info-card .card-badge {
+  display: inline-block;
+  align-self: flex-start;
+  background-color: #2d2415;
+  color: #e4d1b4;
+  font-size: 0.75rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 5px;
+}
+
+.contact-form {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 1.75rem;
+  border-radius: 5px;
+  max-width: 680px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.contact-form label {
+  font-weight: 600;
+  color: #2d2415;
+  font-size: 0.95rem;
+}
+.contact-form .form-control {
+  background-color: rgba(255, 255, 255, 0.7);
+  border: 1px solid #6f5834;
+  color: #2d2415;
 }
 
 /*# sourceMappingURL=style.css.map */
